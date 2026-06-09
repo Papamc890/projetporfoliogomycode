@@ -1,0 +1,11 @@
+/* Barre de navigation */
+
+
+.nav ul li{
+    display: inline;
+    margin: 10px;
+}
+
+.nav ul li a{
+    text-decoration: none;
+}
